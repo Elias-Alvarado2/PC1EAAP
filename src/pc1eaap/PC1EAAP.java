@@ -14,7 +14,7 @@ public class PC1EAAP {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-          System.out.println("Hola mundo en java");
+          System.out.println("Hola mundo en java EAAP");
     }
     
 }
